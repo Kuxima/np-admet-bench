@@ -1,0 +1,16 @@
+figure,file,format,status,checks,pdf_pages,pdf_image_xobjects,pdf_form_xobjects,size_bytes
+Figure_1_data_landscape,Figure_1_data_landscape.png,png,PASS,width_px=True; height_px=True; dpi_600=True; physical_width_in=True; physical_height_in=True,,,,354844
+Figure_1_data_landscape,Figure_1_data_landscape.tiff,tiff,PASS,width_px=True; height_px=True; dpi_600=True; physical_width_in=True; physical_height_in=True; rgb=True; no_alpha=True; lzw=True,,,,704388
+Figure_1_data_landscape,Figure_1_data_landscape.pdf,pdf,PASS,one_page=True; physical_width_in=True; physical_height_in=True; fonts_embedded=True; no_raster_images=True,1.0,0.0,0.0,59704
+Figure_2_partition_degradation,Figure_2_partition_degradation.png,png,PASS,width_px=True; height_px=True; dpi_600=True; physical_width_in=True; physical_height_in=True,,,,327661
+Figure_2_partition_degradation,Figure_2_partition_degradation.tiff,tiff,PASS,width_px=True; height_px=True; dpi_600=True; physical_width_in=True; physical_height_in=True; rgb=True; no_alpha=True; lzw=True,,,,711964
+Figure_2_partition_degradation,Figure_2_partition_degradation.pdf,pdf,PASS,one_page=True; physical_width_in=True; physical_height_in=True; fonts_embedded=True; no_raster_images=True,1.0,0.0,18.0,68616
+Figure_3_representation_and_models,Figure_3_representation_and_models.png,png,PASS,width_px=True; height_px=True; dpi_600=True; physical_width_in=True; physical_height_in=True,,,,953852
+Figure_3_representation_and_models,Figure_3_representation_and_models.tiff,tiff,PASS,width_px=True; height_px=True; dpi_600=True; physical_width_in=True; physical_height_in=True; rgb=True; no_alpha=True; lzw=True,,,,1937802
+Figure_3_representation_and_models,Figure_3_representation_and_models.pdf,pdf,PASS,one_page=True; physical_width_in=True; physical_height_in=True; fonts_embedded=True; no_raster_images=True,1.0,0.0,6.0,86065
+Figure_4_coverage_ablation,Figure_4_coverage_ablation.png,png,PASS,width_px=True; height_px=True; dpi_600=True; physical_width_in=True; physical_height_in=True,,,,459787
+Figure_4_coverage_ablation,Figure_4_coverage_ablation.tiff,tiff,PASS,width_px=True; height_px=True; dpi_600=True; physical_width_in=True; physical_height_in=True; rgb=True; no_alpha=True; lzw=True,,,,760416
+Figure_4_coverage_ablation,Figure_4_coverage_ablation.pdf,pdf,PASS,one_page=True; physical_width_in=True; physical_height_in=True; fonts_embedded=True; no_raster_images=True,1.0,0.0,12.0,66149
+Figure_5_uncertainty_and_external,Figure_5_uncertainty_and_external.png,png,PASS,width_px=True; height_px=True; dpi_600=True; physical_width_in=True; physical_height_in=True,,,,997181
+Figure_5_uncertainty_and_external,Figure_5_uncertainty_and_external.tiff,tiff,PASS,width_px=True; height_px=True; dpi_600=True; physical_width_in=True; physical_height_in=True; rgb=True; no_alpha=True; lzw=True,,,,1654474
+Figure_5_uncertainty_and_external,Figure_5_uncertainty_and_external.pdf,pdf,PASS,one_page=True; physical_width_in=True; physical_height_in=True; fonts_embedded=True; no_raster_images=True,1.0,0.0,13.0,86589

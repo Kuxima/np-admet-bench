@@ -1,0 +1,9 @@
+endpoint,n,n_np,np_frac,split_example
+solubility,47072,1259,2.6746261046906867,solubility_seed_42
+logd,30696,1435,4.674876205368777,solubility_seed_42
+ppb,10448,936,8.958652373660032,solubility_seed_42
+t12_micro,12162,260,2.137806281861536,solubility_seed_42
+vdss,1086,671,61.78637200736649,solubility_seed_42
+herg,14778,331,2.239815942617404,solubility_seed_42
+cyp3a4,9911,414,4.177176874180204,solubility_seed_42
+cyp2d6,6803,310,4.556813170660003,solubility_seed_42

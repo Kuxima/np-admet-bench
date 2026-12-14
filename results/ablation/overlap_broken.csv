@@ -1,0 +1,17 @@
+﻿endpoint,split,n_train,n_test_np,mol_overlap,train_np_frac,scaffold_overlap,test_scaffold_in_train_frac
+solubility,random,28072,160,0,0.02725135366201197,4,1.0
+solubility,np_coldstart,25197,1259,0,0.0,4,1.0
+logd,random,18292,203,0,0.04750710693199213,4,1.0
+logd,np_coldstart,16093,1435,0,0.0,4,1.0
+ppb,random,6315,127,0,0.08741092636579573,4,1.0
+ppb,np_coldstart,5231,936,0,0.0,4,1.0
+t12_micro,random,7332,33,0,0.0220949263502455,4,1.0
+t12_micro,np_coldstart,6546,260,0,0.0,4,1.0
+vdss,random,649,105,0,0.613251155624037,4,1.0
+vdss,np_coldstart,228,671,0,0.0,4,1.0
+herg,random,8874,48,0,0.02186161821050259,4,1.0
+herg,np_coldstart,7945,331,0,0.0,4,1.0
+cyp3a4,random,5989,56,0,0.04374686926031057,4,1.0
+cyp3a4,np_coldstart,5223,414,0,0.0,4,1.0
+cyp2d6,random,4147,43,0,0.047021943573667714,4,1.0
+cyp2d6,np_coldstart,3571,310,0,0.0,4,1.0

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "NP-ADMET Bench: a leakage-aware benchmark for ADMET prediction in natural-product chemical space"
+message: "If you use this benchmark, please cite the manuscript and this repository."
+type: software
+authors:
+  - family-names: He
+    given-names: Yibo
+version: 1.0.0
+date-released: 2026-12-14
+license: MIT
+repository-code: "https://github.com/Kuxima/np-admet-bench"
+keywords:
+  - ADMET
+  - natural products
+  - benchmark
+  - applicability domain
+  - uncertainty quantification
