@@ -24,7 +24,7 @@ ROOT = Path(__file__).resolve().parents[2]
 CODE = ROOT / "code"
 sys.path.insert(0, str(CODE))
 R = ROOT / "results"
-OUT = R / "submission" / "main_figures_v2"
+OUT = R / "figures"
 OUT.mkdir(parents=True, exist_ok=True)
 
 EPS = ["solubility", "logd", "ppb", "t12_micro", "vdss", "herg", "cyp3a4", "cyp2d6"]
@@ -129,8 +129,11 @@ def save(fig: plt.Figure, stem: str, sources: str, recipes: str):
     pdf = OUT / f"{stem}.pdf"
     fig.savefig(png, dpi=600, facecolor="white", edgecolor="none")
     fig.savefig(pdf, dpi=600, facecolor="white", edgecolor="none")
+    # ACS artwork must be RGB: matplotlib writes RGBA PNGs, so flatten to RGB here
     with Image.open(png) as im:
-        im.convert("RGB").save(tiff, compression="tiff_lzw", dpi=(600, 600))
+        rgb = im.convert("RGB")
+        rgb.save(png, dpi=(600, 600))
+        rgb.save(tiff, compression="tiff_lzw", dpi=(600, 600))
     width, height = fig.get_size_inches()
     manifest.append({"figure": stem, "width_in": round(float(width), 2),
                      "height_in": round(float(height), 2), "sources": sources,

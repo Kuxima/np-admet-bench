@@ -25,8 +25,8 @@ mpl.rcParams.update(
 )
 
 ROOT = Path(__file__).resolve().parents[2]
-FIG = ROOT / "results" / "submission" / "main_figures_v2"
-OUT = ROOT / "docs" / "submission"
+FIG = ROOT / "results" / "figures"
+OUT = ROOT / "results" / "figures"
 STEM = OUT / "toc_graphic"
 
 BLUE = "#0072B2"

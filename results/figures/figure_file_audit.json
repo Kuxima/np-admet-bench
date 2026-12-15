@@ -1,820 +1,304 @@
 {
   "overall": "PASS",
+  "failures": [],
   "files": [
     {
       "file": "Figure_1_data_landscape.png",
-      "status": "PASS",
-      "checks": {
-        "width_px": true,
-        "height_px": true,
-        "dpi_600": true,
-        "physical_width_in": true,
-        "physical_height_in": true
-      },
-      "inspection": {
-        "schema_version": "1.0",
-        "input": {
-          "path": "F:\\trae_project\\\u5236\u836fbench\u9879\u76ee\\results\\submission\\main_figures_v2\\Figure_1_data_landscape.png",
-          "name": "Figure_1_data_landscape.png",
-          "suffix": ".png",
-          "size_bytes": 354844
-        },
-        "metadata": {
-          "format": "PNG",
-          "kind": "raster",
-          "width_px": 4320,
-          "height_px": 2160,
-          "pixel_count": 9331200,
-          "mode": "RGBA",
-          "bands": [
-            "R",
-            "G",
-            "B",
-            "A"
-          ],
-          "has_alpha": true,
-          "frames": 1,
-          "dpi_x": 599.9988,
-          "dpi_y": 599.9988,
-          "width_mm_from_metadata": 182.88036576073154,
-          "height_mm_from_metadata": 91.44018288036577,
-          "icc_profile_present": false,
-          "icc_profile_bytes": 0,
-          "compression": null,
-          "exif_present": false
-        }
-      }
+      "kind": "raster",
+      "format": "PNG",
+      "mode": "RGB",
+      "width_px": 4320,
+      "height_px": 2160,
+      "dpi": [
+        600.0,
+        600.0
+      ],
+      "width_in": 7.2,
+      "compression": null,
+      "ok_dpi": true,
+      "ok_mode": true
     },
     {
       "file": "Figure_1_data_landscape.tiff",
-      "status": "PASS",
-      "checks": {
-        "width_px": true,
-        "height_px": true,
-        "dpi_600": true,
-        "physical_width_in": true,
-        "physical_height_in": true,
-        "rgb": true,
-        "no_alpha": true,
-        "lzw": true
-      },
-      "inspection": {
-        "schema_version": "1.0",
-        "input": {
-          "path": "F:\\trae_project\\\u5236\u836fbench\u9879\u76ee\\results\\submission\\main_figures_v2\\Figure_1_data_landscape.tiff",
-          "name": "Figure_1_data_landscape.tiff",
-          "suffix": ".tiff",
-          "size_bytes": 704388
-        },
-        "metadata": {
-          "format": "TIFF",
-          "kind": "raster",
-          "width_px": 4320,
-          "height_px": 2160,
-          "pixel_count": 9331200,
-          "mode": "RGB",
-          "bands": [
-            "R",
-            "G",
-            "B"
-          ],
-          "has_alpha": false,
-          "frames": 1,
-          "dpi_x": 600.0,
-          "dpi_y": 600.0,
-          "width_mm_from_metadata": 182.88,
-          "height_mm_from_metadata": 91.44,
-          "icc_profile_present": false,
-          "icc_profile_bytes": 0,
-          "compression": "tiff_lzw",
-          "exif_present": false
-        }
-      }
+      "kind": "raster",
+      "format": "TIFF",
+      "mode": "RGB",
+      "width_px": 4320,
+      "height_px": 2160,
+      "dpi": [
+        600.0,
+        600.0
+      ],
+      "width_in": 7.2,
+      "compression": "tiff_lzw",
+      "ok_dpi": true,
+      "ok_mode": true,
+      "ok_compression": true
     },
     {
       "file": "Figure_1_data_landscape.pdf",
-      "status": "PASS",
-      "checks": {
-        "one_page": true,
-        "physical_width_in": true,
-        "physical_height_in": true,
-        "fonts_embedded": true,
-        "no_raster_images": true
-      },
-      "inspection": {
-        "schema_version": "1.0",
-        "input": {
-          "path": "F:\\trae_project\\\u5236\u836fbench\u9879\u76ee\\results\\submission\\main_figures_v2\\Figure_1_data_landscape.pdf",
-          "name": "Figure_1_data_landscape.pdf",
-          "suffix": ".pdf",
-          "size_bytes": 59704
-        },
-        "metadata": {
-          "format": "PDF",
-          "kind": "vector-container",
-          "encrypted": false,
-          "page_count": 1,
-          "first_page_width_pt": 518.4,
-          "first_page_height_pt": 259.2,
-          "user_unit": 1.0,
-          "rotation_degrees": 0,
-          "width_mm": 182.87999999999997,
-          "height_mm": 91.43999999999998,
-          "crop_width_mm": 182.87999999999997,
-          "crop_height_mm": 91.43999999999998,
-          "cropbox_differs_from_mediabox": false,
-          "dpi_x": null,
-          "dpi_y": null,
-          "mode": null,
-          "font_resources": {
-            "resource_count": 4,
-            "embedded_count": 4,
-            "unembedded_count": 0,
-            "unknown_count": 0,
-            "all_embedded": true,
-            "fonts": [
-              {
-                "resource": "/F1",
-                "base_font": "/EBWHKJ+ArialMT",
-                "subtype": "/Type0",
-                "embedded": true
-              },
-              {
-                "resource": "/F4",
-                "base_font": "/EBWHKJ+Arial-BoldMT",
-                "subtype": "/Type0",
-                "embedded": true
-              },
-              {
-                "resource": "/F2",
-                "base_font": "/GCWXDV+DejaVuSans-Oblique",
-                "subtype": "/Type0",
-                "embedded": true
-              },
-              {
-                "resource": "/F3",
-                "base_font": "/BMQQDV+DejaVuSans",
-                "subtype": "/Type0",
-                "embedded": true
-              }
-            ],
-            "scope": "first page resource dictionary only"
-          },
-          "note": "Dimensions use first-page MediaBox with UserUnit and rotation; CropBox dimensions are reported separately. Raw first_page_*_pt values are unscaled user coordinates. Page size and fonts do not establish the resolution of embedded raster images."
-        }
-      }
+      "kind": "pdf",
+      "page_in": [
+        7.2,
+        3.6
+      ],
+      "fonts": [
+        "/BMQQDV+DejaVuSans",
+        "/EBWHKJ+Arial-BoldMT",
+        "/EBWHKJ+ArialMT",
+        "/GCWXDV+DejaVuSans-Oblique"
+      ],
+      "fonts_not_embedded": [],
+      "xobjects": 0,
+      "ok_embedded": true
     },
     {
       "file": "Figure_2_partition_degradation.png",
-      "status": "PASS",
-      "checks": {
-        "width_px": true,
-        "height_px": true,
-        "dpi_600": true,
-        "physical_width_in": true,
-        "physical_height_in": true
-      },
-      "inspection": {
-        "schema_version": "1.0",
-        "input": {
-          "path": "F:\\trae_project\\\u5236\u836fbench\u9879\u76ee\\results\\submission\\main_figures_v2\\Figure_2_partition_degradation.png",
-          "name": "Figure_2_partition_degradation.png",
-          "suffix": ".png",
-          "size_bytes": 327661
-        },
-        "metadata": {
-          "format": "PNG",
-          "kind": "raster",
-          "width_px": 4320,
-          "height_px": 2490,
-          "pixel_count": 10756800,
-          "mode": "RGBA",
-          "bands": [
-            "R",
-            "G",
-            "B",
-            "A"
-          ],
-          "has_alpha": true,
-          "frames": 1,
-          "dpi_x": 599.9988,
-          "dpi_y": 599.9988,
-          "width_mm_from_metadata": 182.88036576073154,
-          "height_mm_from_metadata": 105.41021082042165,
-          "icc_profile_present": false,
-          "icc_profile_bytes": 0,
-          "compression": null,
-          "exif_present": false
-        }
-      }
+      "kind": "raster",
+      "format": "PNG",
+      "mode": "RGB",
+      "width_px": 4320,
+      "height_px": 2490,
+      "dpi": [
+        600.0,
+        600.0
+      ],
+      "width_in": 7.2,
+      "compression": null,
+      "ok_dpi": true,
+      "ok_mode": true
     },
     {
       "file": "Figure_2_partition_degradation.tiff",
-      "status": "PASS",
-      "checks": {
-        "width_px": true,
-        "height_px": true,
-        "dpi_600": true,
-        "physical_width_in": true,
-        "physical_height_in": true,
-        "rgb": true,
-        "no_alpha": true,
-        "lzw": true
-      },
-      "inspection": {
-        "schema_version": "1.0",
-        "input": {
-          "path": "F:\\trae_project\\\u5236\u836fbench\u9879\u76ee\\results\\submission\\main_figures_v2\\Figure_2_partition_degradation.tiff",
-          "name": "Figure_2_partition_degradation.tiff",
-          "suffix": ".tiff",
-          "size_bytes": 711964
-        },
-        "metadata": {
-          "format": "TIFF",
-          "kind": "raster",
-          "width_px": 4320,
-          "height_px": 2490,
-          "pixel_count": 10756800,
-          "mode": "RGB",
-          "bands": [
-            "R",
-            "G",
-            "B"
-          ],
-          "has_alpha": false,
-          "frames": 1,
-          "dpi_x": 600.0,
-          "dpi_y": 600.0,
-          "width_mm_from_metadata": 182.88,
-          "height_mm_from_metadata": 105.41,
-          "icc_profile_present": false,
-          "icc_profile_bytes": 0,
-          "compression": "tiff_lzw",
-          "exif_present": false
-        }
-      }
+      "kind": "raster",
+      "format": "TIFF",
+      "mode": "RGB",
+      "width_px": 4320,
+      "height_px": 2490,
+      "dpi": [
+        600.0,
+        600.0
+      ],
+      "width_in": 7.2,
+      "compression": "tiff_lzw",
+      "ok_dpi": true,
+      "ok_mode": true,
+      "ok_compression": true
     },
     {
       "file": "Figure_2_partition_degradation.pdf",
-      "status": "PASS",
-      "checks": {
-        "one_page": true,
-        "physical_width_in": true,
-        "physical_height_in": true,
-        "fonts_embedded": true,
-        "no_raster_images": true
-      },
-      "inspection": {
-        "schema_version": "1.0",
-        "input": {
-          "path": "F:\\trae_project\\\u5236\u836fbench\u9879\u76ee\\results\\submission\\main_figures_v2\\Figure_2_partition_degradation.pdf",
-          "name": "Figure_2_partition_degradation.pdf",
-          "suffix": ".pdf",
-          "size_bytes": 68616
-        },
-        "metadata": {
-          "format": "PDF",
-          "kind": "vector-container",
-          "encrypted": false,
-          "page_count": 1,
-          "first_page_width_pt": 518.4,
-          "first_page_height_pt": 298.8,
-          "user_unit": 1.0,
-          "rotation_degrees": 0,
-          "width_mm": 182.87999999999997,
-          "height_mm": 105.41,
-          "crop_width_mm": 182.87999999999997,
-          "crop_height_mm": 105.41,
-          "cropbox_differs_from_mediabox": false,
-          "dpi_x": null,
-          "dpi_y": null,
-          "mode": null,
-          "font_resources": {
-            "resource_count": 4,
-            "embedded_count": 4,
-            "unembedded_count": 0,
-            "unknown_count": 0,
-            "all_embedded": true,
-            "fonts": [
-              {
-                "resource": "/F1",
-                "base_font": "/EBWHKJ+ArialMT",
-                "subtype": "/Type0",
-                "embedded": true
-              },
-              {
-                "resource": "/F4",
-                "base_font": "/EBWHKJ+Arial-BoldMT",
-                "subtype": "/Type0",
-                "embedded": true
-              },
-              {
-                "resource": "/F2",
-                "base_font": "/GCWXDV+DejaVuSans-Oblique",
-                "subtype": "/Type0",
-                "embedded": true
-              },
-              {
-                "resource": "/F3",
-                "base_font": "/BMQQDV+DejaVuSans",
-                "subtype": "/Type0",
-                "embedded": true
-              }
-            ],
-            "scope": "first page resource dictionary only"
-          },
-          "note": "Dimensions use first-page MediaBox with UserUnit and rotation; CropBox dimensions are reported separately. Raw first_page_*_pt values are unscaled user coordinates. Page size and fonts do not establish the resolution of embedded raster images."
-        }
-      }
+      "kind": "pdf",
+      "page_in": [
+        7.2,
+        4.15
+      ],
+      "fonts": [
+        "/BMQQDV+DejaVuSans",
+        "/EBWHKJ+Arial-BoldMT",
+        "/EBWHKJ+ArialMT",
+        "/GCWXDV+DejaVuSans-Oblique"
+      ],
+      "fonts_not_embedded": [],
+      "xobjects": 18,
+      "ok_embedded": true
     },
     {
       "file": "Figure_3_representation_and_models.png",
-      "status": "PASS",
-      "checks": {
-        "width_px": true,
-        "height_px": true,
-        "dpi_600": true,
-        "physical_width_in": true,
-        "physical_height_in": true
-      },
-      "inspection": {
-        "schema_version": "1.0",
-        "input": {
-          "path": "F:\\trae_project\\\u5236\u836fbench\u9879\u76ee\\results\\submission\\main_figures_v2\\Figure_3_representation_and_models.png",
-          "name": "Figure_3_representation_and_models.png",
-          "suffix": ".png",
-          "size_bytes": 953852
-        },
-        "metadata": {
-          "format": "PNG",
-          "kind": "raster",
-          "width_px": 4320,
-          "height_px": 3990,
-          "pixel_count": 17236800,
-          "mode": "RGBA",
-          "bands": [
-            "R",
-            "G",
-            "B",
-            "A"
-          ],
-          "has_alpha": true,
-          "frames": 1,
-          "dpi_x": 599.9988,
-          "dpi_y": 599.9988,
-          "width_mm_from_metadata": 182.88036576073154,
-          "height_mm_from_metadata": 168.91033782067564,
-          "icc_profile_present": false,
-          "icc_profile_bytes": 0,
-          "compression": null,
-          "exif_present": false
-        }
-      }
+      "kind": "raster",
+      "format": "PNG",
+      "mode": "RGB",
+      "width_px": 4320,
+      "height_px": 3990,
+      "dpi": [
+        600.0,
+        600.0
+      ],
+      "width_in": 7.2,
+      "compression": null,
+      "ok_dpi": true,
+      "ok_mode": true
     },
     {
       "file": "Figure_3_representation_and_models.tiff",
-      "status": "PASS",
-      "checks": {
-        "width_px": true,
-        "height_px": true,
-        "dpi_600": true,
-        "physical_width_in": true,
-        "physical_height_in": true,
-        "rgb": true,
-        "no_alpha": true,
-        "lzw": true
-      },
-      "inspection": {
-        "schema_version": "1.0",
-        "input": {
-          "path": "F:\\trae_project\\\u5236\u836fbench\u9879\u76ee\\results\\submission\\main_figures_v2\\Figure_3_representation_and_models.tiff",
-          "name": "Figure_3_representation_and_models.tiff",
-          "suffix": ".tiff",
-          "size_bytes": 1937802
-        },
-        "metadata": {
-          "format": "TIFF",
-          "kind": "raster",
-          "width_px": 4320,
-          "height_px": 3990,
-          "pixel_count": 17236800,
-          "mode": "RGB",
-          "bands": [
-            "R",
-            "G",
-            "B"
-          ],
-          "has_alpha": false,
-          "frames": 1,
-          "dpi_x": 600.0,
-          "dpi_y": 600.0,
-          "width_mm_from_metadata": 182.88,
-          "height_mm_from_metadata": 168.91,
-          "icc_profile_present": false,
-          "icc_profile_bytes": 0,
-          "compression": "tiff_lzw",
-          "exif_present": false
-        }
-      }
+      "kind": "raster",
+      "format": "TIFF",
+      "mode": "RGB",
+      "width_px": 4320,
+      "height_px": 3990,
+      "dpi": [
+        600.0,
+        600.0
+      ],
+      "width_in": 7.2,
+      "compression": "tiff_lzw",
+      "ok_dpi": true,
+      "ok_mode": true,
+      "ok_compression": true
     },
     {
       "file": "Figure_3_representation_and_models.pdf",
-      "status": "PASS",
-      "checks": {
-        "one_page": true,
-        "physical_width_in": true,
-        "physical_height_in": true,
-        "fonts_embedded": true,
-        "no_raster_images": true
-      },
-      "inspection": {
-        "schema_version": "1.0",
-        "input": {
-          "path": "F:\\trae_project\\\u5236\u836fbench\u9879\u76ee\\results\\submission\\main_figures_v2\\Figure_3_representation_and_models.pdf",
-          "name": "Figure_3_representation_and_models.pdf",
-          "suffix": ".pdf",
-          "size_bytes": 86065
-        },
-        "metadata": {
-          "format": "PDF",
-          "kind": "vector-container",
-          "encrypted": false,
-          "page_count": 1,
-          "first_page_width_pt": 518.4,
-          "first_page_height_pt": 478.8,
-          "user_unit": 1.0,
-          "rotation_degrees": 0,
-          "width_mm": 182.87999999999997,
-          "height_mm": 168.91,
-          "crop_width_mm": 182.87999999999997,
-          "crop_height_mm": 168.91,
-          "cropbox_differs_from_mediabox": false,
-          "dpi_x": null,
-          "dpi_y": null,
-          "mode": null,
-          "font_resources": {
-            "resource_count": 4,
-            "embedded_count": 4,
-            "unembedded_count": 0,
-            "unknown_count": 0,
-            "all_embedded": true,
-            "fonts": [
-              {
-                "resource": "/F1",
-                "base_font": "/EBWHKJ+ArialMT",
-                "subtype": "/Type0",
-                "embedded": true
-              },
-              {
-                "resource": "/F4",
-                "base_font": "/EBWHKJ+Arial-BoldMT",
-                "subtype": "/Type0",
-                "embedded": true
-              },
-              {
-                "resource": "/F2",
-                "base_font": "/GCWXDV+DejaVuSans-Oblique",
-                "subtype": "/Type0",
-                "embedded": true
-              },
-              {
-                "resource": "/F3",
-                "base_font": "/BMQQDV+DejaVuSans",
-                "subtype": "/Type0",
-                "embedded": true
-              }
-            ],
-            "scope": "first page resource dictionary only"
-          },
-          "note": "Dimensions use first-page MediaBox with UserUnit and rotation; CropBox dimensions are reported separately. Raw first_page_*_pt values are unscaled user coordinates. Page size and fonts do not establish the resolution of embedded raster images."
-        }
-      }
+      "kind": "pdf",
+      "page_in": [
+        7.2,
+        6.65
+      ],
+      "fonts": [
+        "/BMQQDV+DejaVuSans",
+        "/EBWHKJ+Arial-BoldMT",
+        "/EBWHKJ+ArialMT",
+        "/GCWXDV+DejaVuSans-Oblique"
+      ],
+      "fonts_not_embedded": [],
+      "xobjects": 6,
+      "ok_embedded": true
     },
     {
       "file": "Figure_4_coverage_ablation.png",
-      "status": "PASS",
-      "checks": {
-        "width_px": true,
-        "height_px": true,
-        "dpi_600": true,
-        "physical_width_in": true,
-        "physical_height_in": true
-      },
-      "inspection": {
-        "schema_version": "1.0",
-        "input": {
-          "path": "F:\\trae_project\\\u5236\u836fbench\u9879\u76ee\\results\\submission\\main_figures_v2\\Figure_4_coverage_ablation.png",
-          "name": "Figure_4_coverage_ablation.png",
-          "suffix": ".png",
-          "size_bytes": 459787
-        },
-        "metadata": {
-          "format": "PNG",
-          "kind": "raster",
-          "width_px": 4320,
-          "height_px": 2490,
-          "pixel_count": 10756800,
-          "mode": "RGBA",
-          "bands": [
-            "R",
-            "G",
-            "B",
-            "A"
-          ],
-          "has_alpha": true,
-          "frames": 1,
-          "dpi_x": 599.9988,
-          "dpi_y": 599.9988,
-          "width_mm_from_metadata": 182.88036576073154,
-          "height_mm_from_metadata": 105.41021082042165,
-          "icc_profile_present": false,
-          "icc_profile_bytes": 0,
-          "compression": null,
-          "exif_present": false
-        }
-      }
+      "kind": "raster",
+      "format": "PNG",
+      "mode": "RGB",
+      "width_px": 4320,
+      "height_px": 2490,
+      "dpi": [
+        600.0,
+        600.0
+      ],
+      "width_in": 7.2,
+      "compression": null,
+      "ok_dpi": true,
+      "ok_mode": true
     },
     {
       "file": "Figure_4_coverage_ablation.tiff",
-      "status": "PASS",
-      "checks": {
-        "width_px": true,
-        "height_px": true,
-        "dpi_600": true,
-        "physical_width_in": true,
-        "physical_height_in": true,
-        "rgb": true,
-        "no_alpha": true,
-        "lzw": true
-      },
-      "inspection": {
-        "schema_version": "1.0",
-        "input": {
-          "path": "F:\\trae_project\\\u5236\u836fbench\u9879\u76ee\\results\\submission\\main_figures_v2\\Figure_4_coverage_ablation.tiff",
-          "name": "Figure_4_coverage_ablation.tiff",
-          "suffix": ".tiff",
-          "size_bytes": 760416
-        },
-        "metadata": {
-          "format": "TIFF",
-          "kind": "raster",
-          "width_px": 4320,
-          "height_px": 2490,
-          "pixel_count": 10756800,
-          "mode": "RGB",
-          "bands": [
-            "R",
-            "G",
-            "B"
-          ],
-          "has_alpha": false,
-          "frames": 1,
-          "dpi_x": 600.0,
-          "dpi_y": 600.0,
-          "width_mm_from_metadata": 182.88,
-          "height_mm_from_metadata": 105.41,
-          "icc_profile_present": false,
-          "icc_profile_bytes": 0,
-          "compression": "tiff_lzw",
-          "exif_present": false
-        }
-      }
+      "kind": "raster",
+      "format": "TIFF",
+      "mode": "RGB",
+      "width_px": 4320,
+      "height_px": 2490,
+      "dpi": [
+        600.0,
+        600.0
+      ],
+      "width_in": 7.2,
+      "compression": "tiff_lzw",
+      "ok_dpi": true,
+      "ok_mode": true,
+      "ok_compression": true
     },
     {
       "file": "Figure_4_coverage_ablation.pdf",
-      "status": "PASS",
-      "checks": {
-        "one_page": true,
-        "physical_width_in": true,
-        "physical_height_in": true,
-        "fonts_embedded": true,
-        "no_raster_images": true
-      },
-      "inspection": {
-        "schema_version": "1.0",
-        "input": {
-          "path": "F:\\trae_project\\\u5236\u836fbench\u9879\u76ee\\results\\submission\\main_figures_v2\\Figure_4_coverage_ablation.pdf",
-          "name": "Figure_4_coverage_ablation.pdf",
-          "suffix": ".pdf",
-          "size_bytes": 66149
-        },
-        "metadata": {
-          "format": "PDF",
-          "kind": "vector-container",
-          "encrypted": false,
-          "page_count": 1,
-          "first_page_width_pt": 518.4,
-          "first_page_height_pt": 298.8,
-          "user_unit": 1.0,
-          "rotation_degrees": 0,
-          "width_mm": 182.87999999999997,
-          "height_mm": 105.41,
-          "crop_width_mm": 182.87999999999997,
-          "crop_height_mm": 105.41,
-          "cropbox_differs_from_mediabox": false,
-          "dpi_x": null,
-          "dpi_y": null,
-          "mode": null,
-          "font_resources": {
-            "resource_count": 4,
-            "embedded_count": 4,
-            "unembedded_count": 0,
-            "unknown_count": 0,
-            "all_embedded": true,
-            "fonts": [
-              {
-                "resource": "/F1",
-                "base_font": "/EBWHKJ+ArialMT",
-                "subtype": "/Type0",
-                "embedded": true
-              },
-              {
-                "resource": "/F4",
-                "base_font": "/EBWHKJ+Arial-BoldMT",
-                "subtype": "/Type0",
-                "embedded": true
-              },
-              {
-                "resource": "/F2",
-                "base_font": "/GCWXDV+DejaVuSans-Oblique",
-                "subtype": "/Type0",
-                "embedded": true
-              },
-              {
-                "resource": "/F3",
-                "base_font": "/BMQQDV+DejaVuSans",
-                "subtype": "/Type0",
-                "embedded": true
-              }
-            ],
-            "scope": "first page resource dictionary only"
-          },
-          "note": "Dimensions use first-page MediaBox with UserUnit and rotation; CropBox dimensions are reported separately. Raw first_page_*_pt values are unscaled user coordinates. Page size and fonts do not establish the resolution of embedded raster images."
-        }
-      }
+      "kind": "pdf",
+      "page_in": [
+        7.2,
+        4.15
+      ],
+      "fonts": [
+        "/BMQQDV+DejaVuSans",
+        "/EBWHKJ+Arial-BoldMT",
+        "/EBWHKJ+ArialMT",
+        "/GCWXDV+DejaVuSans-Oblique"
+      ],
+      "fonts_not_embedded": [],
+      "xobjects": 12,
+      "ok_embedded": true
     },
     {
       "file": "Figure_5_uncertainty_and_external.png",
-      "status": "PASS",
-      "checks": {
-        "width_px": true,
-        "height_px": true,
-        "dpi_600": true,
-        "physical_width_in": true,
-        "physical_height_in": true
-      },
-      "inspection": {
-        "schema_version": "1.0",
-        "input": {
-          "path": "F:\\trae_project\\\u5236\u836fbench\u9879\u76ee\\results\\submission\\main_figures_v2\\Figure_5_uncertainty_and_external.png",
-          "name": "Figure_5_uncertainty_and_external.png",
-          "suffix": ".png",
-          "size_bytes": 997181
-        },
-        "metadata": {
-          "format": "PNG",
-          "kind": "raster",
-          "width_px": 4320,
-          "height_px": 4290,
-          "pixel_count": 18532800,
-          "mode": "RGBA",
-          "bands": [
-            "R",
-            "G",
-            "B",
-            "A"
-          ],
-          "has_alpha": true,
-          "frames": 1,
-          "dpi_x": 599.9988,
-          "dpi_y": 599.9988,
-          "width_mm_from_metadata": 182.88036576073154,
-          "height_mm_from_metadata": 181.61036322072644,
-          "icc_profile_present": false,
-          "icc_profile_bytes": 0,
-          "compression": null,
-          "exif_present": false
-        }
-      }
+      "kind": "raster",
+      "format": "PNG",
+      "mode": "RGB",
+      "width_px": 4320,
+      "height_px": 4290,
+      "dpi": [
+        600.0,
+        600.0
+      ],
+      "width_in": 7.2,
+      "compression": null,
+      "ok_dpi": true,
+      "ok_mode": true
     },
     {
       "file": "Figure_5_uncertainty_and_external.tiff",
-      "status": "PASS",
-      "checks": {
-        "width_px": true,
-        "height_px": true,
-        "dpi_600": true,
-        "physical_width_in": true,
-        "physical_height_in": true,
-        "rgb": true,
-        "no_alpha": true,
-        "lzw": true
-      },
-      "inspection": {
-        "schema_version": "1.0",
-        "input": {
-          "path": "F:\\trae_project\\\u5236\u836fbench\u9879\u76ee\\results\\submission\\main_figures_v2\\Figure_5_uncertainty_and_external.tiff",
-          "name": "Figure_5_uncertainty_and_external.tiff",
-          "suffix": ".tiff",
-          "size_bytes": 1654474
-        },
-        "metadata": {
-          "format": "TIFF",
-          "kind": "raster",
-          "width_px": 4320,
-          "height_px": 4290,
-          "pixel_count": 18532800,
-          "mode": "RGB",
-          "bands": [
-            "R",
-            "G",
-            "B"
-          ],
-          "has_alpha": false,
-          "frames": 1,
-          "dpi_x": 600.0,
-          "dpi_y": 600.0,
-          "width_mm_from_metadata": 182.88,
-          "height_mm_from_metadata": 181.60999999999999,
-          "icc_profile_present": false,
-          "icc_profile_bytes": 0,
-          "compression": "tiff_lzw",
-          "exif_present": false
-        }
-      }
+      "kind": "raster",
+      "format": "TIFF",
+      "mode": "RGB",
+      "width_px": 4320,
+      "height_px": 4290,
+      "dpi": [
+        600.0,
+        600.0
+      ],
+      "width_in": 7.2,
+      "compression": "tiff_lzw",
+      "ok_dpi": true,
+      "ok_mode": true,
+      "ok_compression": true
     },
     {
       "file": "Figure_5_uncertainty_and_external.pdf",
-      "status": "PASS",
-      "checks": {
-        "one_page": true,
-        "physical_width_in": true,
-        "physical_height_in": true,
-        "fonts_embedded": true,
-        "no_raster_images": true
-      },
-      "inspection": {
-        "schema_version": "1.0",
-        "input": {
-          "path": "F:\\trae_project\\\u5236\u836fbench\u9879\u76ee\\results\\submission\\main_figures_v2\\Figure_5_uncertainty_and_external.pdf",
-          "name": "Figure_5_uncertainty_and_external.pdf",
-          "suffix": ".pdf",
-          "size_bytes": 86589
-        },
-        "metadata": {
-          "format": "PDF",
-          "kind": "vector-container",
-          "encrypted": false,
-          "page_count": 1,
-          "first_page_width_pt": 518.4,
-          "first_page_height_pt": 514.8,
-          "user_unit": 1.0,
-          "rotation_degrees": 0,
-          "width_mm": 182.87999999999997,
-          "height_mm": 181.60999999999999,
-          "crop_width_mm": 182.87999999999997,
-          "crop_height_mm": 181.60999999999999,
-          "cropbox_differs_from_mediabox": false,
-          "dpi_x": null,
-          "dpi_y": null,
-          "mode": null,
-          "font_resources": {
-            "resource_count": 4,
-            "embedded_count": 4,
-            "unembedded_count": 0,
-            "unknown_count": 0,
-            "all_embedded": true,
-            "fonts": [
-              {
-                "resource": "/F1",
-                "base_font": "/EBWHKJ+ArialMT",
-                "subtype": "/Type0",
-                "embedded": true
-              },
-              {
-                "resource": "/F2",
-                "base_font": "/EBWHKJ+Arial-BoldMT",
-                "subtype": "/Type0",
-                "embedded": true
-              },
-              {
-                "resource": "/F3",
-                "base_font": "/GCWXDV+DejaVuSans-Oblique",
-                "subtype": "/Type0",
-                "embedded": true
-              },
-              {
-                "resource": "/F4",
-                "base_font": "/BMQQDV+DejaVuSans",
-                "subtype": "/Type0",
-                "embedded": true
-              }
-            ],
-            "scope": "first page resource dictionary only"
-          },
-          "note": "Dimensions use first-page MediaBox with UserUnit and rotation; CropBox dimensions are reported separately. Raw first_page_*_pt values are unscaled user coordinates. Page size and fonts do not establish the resolution of embedded raster images."
-        }
-      }
+      "kind": "pdf",
+      "page_in": [
+        7.2,
+        7.15
+      ],
+      "fonts": [
+        "/BMQQDV+DejaVuSans",
+        "/EBWHKJ+Arial-BoldMT",
+        "/EBWHKJ+ArialMT",
+        "/GCWXDV+DejaVuSans-Oblique"
+      ],
+      "fonts_not_embedded": [],
+      "xobjects": 13,
+      "ok_embedded": true
+    },
+    {
+      "file": "toc_graphic.png",
+      "kind": "raster",
+      "format": "PNG",
+      "mode": "RGB",
+      "width_px": 1950,
+      "height_px": 1050,
+      "dpi": [
+        600.0,
+        600.0
+      ],
+      "width_in": 3.25,
+      "compression": null,
+      "ok_dpi": true,
+      "ok_mode": true
+    },
+    {
+      "file": "toc_graphic.tiff",
+      "kind": "raster",
+      "format": "TIFF",
+      "mode": "RGB",
+      "width_px": 1950,
+      "height_px": 1050,
+      "dpi": [
+        600.0,
+        600.0
+      ],
+      "width_in": 3.25,
+      "compression": "tiff_lzw",
+      "ok_dpi": true,
+      "ok_mode": true,
+      "ok_compression": true
+    },
+    {
+      "file": "toc_graphic.pdf",
+      "kind": "pdf",
+      "page_in": [
+        3.25,
+        1.75
+      ],
+      "fonts": [
+        "/EBWHKJ+Arial-BoldMT",
+        "/EBWHKJ+ArialMT"
+      ],
+      "fonts_not_embedded": [],
+      "xobjects": 2,
+      "ok_embedded": true
     }
   ]
 }

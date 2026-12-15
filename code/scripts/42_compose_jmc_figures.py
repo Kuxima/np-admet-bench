@@ -20,7 +20,9 @@ ROOT = Path(__file__).resolve().parents[2]
 CODE = ROOT / "code"
 sys.path.insert(0, str(CODE))
 R = ROOT / "results"
-OUT = R / "submission" / "main_figures"
+# Earlier seven-panel composite set, kept for provenance only.
+# The figures used in the paper are produced by 43_redraw_jmc_figures_vivid.py.
+OUT = R / "composite_v1"
 OUT.mkdir(parents=True, exist_ok=True)
 
 EPS = ["solubility", "logd", "ppb", "t12_micro", "vdss", "herg", "cyp3a4", "cyp2d6"]

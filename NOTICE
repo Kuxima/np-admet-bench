@@ -1,0 +1,25 @@
+NP-ADMET Bench — licence scope
+==============================
+
+Copyright (c) 2026 Yibo He and contributors.
+
+The MIT licence in LICENSE applies to the software in this repository:
+everything under `code/`, and the shell/PowerShell helpers next to it.
+
+Data files are NOT covered by MIT. Their terms follow the source they derive
+from, as listed in the table below and in `docs/DATA_LICENSE.md`:
+
+  splits/*.csv, data/*_labels.csv            CC BY-SA 4.0  (derived from ChEMBL 37)
+  results/pilot/*.csv, results/ablation/*    CC BY 4.0     (generated here)
+  results/uncertainty/*.csv                  CC BY 4.0     (generated here)
+  results/herg_external/*.csv                see docs/DATA_LICENSE.md
+                                             redistributed as InChIKey + label only
+  results/figures/*.png|tiff|pdf|*.csv       CC BY 4.0     (generated here)
+
+Because the label tables are derived from ChEMBL, any redistribution or
+adaptation of those files must keep the CC BY-SA 4.0 terms and must credit
+ChEMBL (https://www.ebi.ac.uk/chembl/). The natural-product membership flags in
+the label tables were computed from COCONUT (CC BY 4.0), LOTUS (CC0 / CC BY 4.0)
+and NPAtlas (CC BY 4.0); credit those sources as well.
+
+If you reuse the benchmark, please cite the manuscript and this repository.

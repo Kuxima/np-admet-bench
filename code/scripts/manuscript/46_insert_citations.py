@@ -12,7 +12,8 @@ from __future__ import annotations
 import re
 from pathlib import Path
 
-MD = Path(r"F:\trae_project\制药bench项目\docs\manuscript_v2.md")
+ROOT = Path(__file__).resolve().parents[3]
+MD = ROOT / "docs" / "manuscript_v2.md"
 
 BIB = {
     1: "Atanasov, A. G.; Zotchev, S. B.; Dirsch, V. M.; Supuran, C. T. Natural Products in Drug Discovery: Advances and Opportunities. *Nat. Rev. Drug Discovery* **2021**, *20*, 200–216. DOI: 10.1038/s41573-020-00114-z.",

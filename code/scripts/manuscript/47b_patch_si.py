@@ -6,7 +6,7 @@ from __future__ import annotations
 import re
 from pathlib import Path
 
-P = Path(r"F:\trae_project\制药bench项目\code\scripts\47_build_supporting_information.py")
+P = Path(__file__).resolve().with_name("47_build_supporting_information.py")
 t = P.read_text(encoding="utf-8")
 
 S5 = '''def s5() -> str:

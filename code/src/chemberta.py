@@ -12,7 +12,7 @@ from pathlib import Path
 import numpy as np
 import torch
 
-CKPT = Path(r"F:\trae_project\制药bench项目\models\chemberta-77m-mtr")
+CKPT = Path(os.environ.get("CHEMBERTA_CKPT", Path(__file__).resolve().parents[2] / "models" / "chemberta-77m-mtr"))
 
 
 class ChemBERTaModel:

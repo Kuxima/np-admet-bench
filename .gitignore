@@ -2,9 +2,22 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .venv/
-data/raw/
-data/processed/
 logs/
 *.sqlite
 *.tar.gz
 *.zip
+results/composite_v1/
+
+# bulky caches rebuilt from data/raw are not tracked; the assembled benchmark
+# tables and the molecule-year index are, because figures and baselines read them
+data/raw/
+data/processed/*
+!data/processed/solubility.parquet
+!data/processed/logd.parquet
+!data/processed/ppb.parquet
+!data/processed/t12_micro.parquet
+!data/processed/vdss.parquet
+!data/processed/herg.parquet
+!data/processed/cyp3a4.parquet
+!data/processed/cyp2d6.parquet
+!data/processed/molecule_year.parquet

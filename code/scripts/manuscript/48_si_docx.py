@@ -11,7 +11,7 @@ from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 from docx.shared import Inches, Pt
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[3]
 MD = ROOT / "docs" / "supporting_information.md"
 DOCX = ROOT / "docs" / "supporting_information.docx"
 
