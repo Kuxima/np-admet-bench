@@ -10,6 +10,7 @@ Data files are NOT covered by MIT. Their terms follow the source they derive
 from, as listed in the table below and in `docs/DATA_LICENSE.md`:
 
   splits/*.csv, data/*_labels.csv            CC BY-SA 4.0  (derived from ChEMBL 37)
+  data/processed/*.parquet                   CC BY-SA 4.0  (derived from ChEMBL 37)
   results/pilot/*.csv, results/ablation/*    CC BY 4.0     (generated here)
   results/uncertainty/*.csv                  CC BY 4.0     (generated here)
   results/herg_external/*.csv                see docs/DATA_LICENSE.md

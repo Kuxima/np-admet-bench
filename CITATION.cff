@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: He
     given-names: Yibo
-version: 1.0.0
+version: 1.0.1
 date-released: 2026-12-14
 license: MIT
 repository-code: "https://github.com/Kuxima/np-admet-bench"
