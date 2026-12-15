@@ -115,7 +115,8 @@ def main() -> None:
     pd.concat(pred_frames, ignore_index=True).to_csv(
         OUT / "predictions.csv", index=False, encoding="utf-8-sig")
 
-    ext[["ik_parent_full", "smiles_parent", "label", "sim", "source"]].to_csv(
+    # structures are not redistributable for this subset: export InChIKey + label only
+    ext[["ik_parent_full", "label", "sim", "source"]].to_csv(
         OUT / "external_np_similarity.csv", index=False, encoding="utf-8-sig")
     print("external NP max-sim: median %.3f, <0.4 %.1f%%" % (
         np.median(ext.sim), 100 * (ext.sim < 0.4).mean()))
